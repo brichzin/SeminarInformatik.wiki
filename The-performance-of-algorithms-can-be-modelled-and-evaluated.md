@@ -1,5 +1,5 @@
 # Schlagwörter
-Effizienz, Algorithmus, Nutzerbedürfnisse, Umweltfreundlichkeit
+Effizienz, Algorithmus, Nutzerbedürfnisse
 
 # Zusammenfassung
 * Leistung von Algorithmen kann bewertet werden.
