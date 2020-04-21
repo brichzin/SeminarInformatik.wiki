@@ -1,14 +1,14 @@
-# Schlagwörter
+## Schlagwörter
 
-# Zusammenfassung
+## Zusammenfassung
 * Algorithmus definiert durch 6 Eigenschaften:
-* Sequenz
-* Selektion
-* Iteration
-* Input
-* Output
-* Datenspeicherung
+- Sequenz
+- Selektion
+- Iteration
+- Input
+- Output
+- Datenspeicherung
 
-# Details
+## Details
 
-# Bezüge Lehrplan
+## Bezüge Lehrplan
