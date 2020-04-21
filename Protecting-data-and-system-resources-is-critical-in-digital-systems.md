@@ -18,4 +18,6 @@ Datenschutz, Verschlüsselungsmethoden, Datensicherheit, Social Engeneering
 Inf 7 - Chancen und Risiken digitaler KOmmunikation (5 Std)
 Inf 9 - Datenschutz (6 Std?)
 INf 12 - Passwortsicherheit im KOntext von Komplexität ( 1 Std)
+## Besonderes
+beeindruckend die klare Botschaft welche gesellschaftliche Verantwortung /Auswirkungen von diesem Bereich ausgehen
  
