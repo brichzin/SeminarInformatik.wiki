@@ -27,4 +27,8 @@ Programmiersprache, Programme, Turing-Vollständigkeit
    - Geräte bleiben flexibel in ihrem Nutzen
 
 ## Bezüge Lehrplan
-TODO
+Inf 7: Beschreibung von Abläufen durch Algorithmen
+Inf 9: Funktionen und Datenflüsse ?
+Inf 10: Objekte und Abläufe
+Inf 11: Praktische Softwareentwicklung
+Inf 12: formale Sprachen
