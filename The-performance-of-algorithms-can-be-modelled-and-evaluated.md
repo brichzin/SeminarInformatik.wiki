@@ -19,5 +19,8 @@ Effizienz, Algorithmus, Nutzerbedürfnisse
 * Die Informatik befasst sich routinemäßig mit sehr großen und sehr kleinen Mengen von Informationen. Es ist wichtig, in der Lage zu sein, diese Situationen zu bewerten, da sie manchmal zu unseren Gunsten wirken und manchmal gegen uns.
 
 # Bezüge Lehrplan
+NT7 2.3 Beschreibung von Abläufen durch Algorithmen,
+LP Plus Informatik 9.3: Grundlagen der objektorientierten Modellierung und Programmierung,
+LP Plus Informatik 10.2: Objektorientierte Modellierung und Programmierung
 
 # Besonderes
