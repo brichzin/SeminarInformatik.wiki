@@ -19,4 +19,5 @@ Netzwerk, Kommunikation, Protokolle
 * Standards als Ergebnis von Abwägungen (von Komitees, Industrie oder Arbeitsgruppen) oder durch verbreitete Nutzung
 
 ## Bezüge Lehrplan
-TODO
+* Inf 7: Vernetzte Informationsstrukturen, Chancen und Risiken digitaler Kommunikation
+* Inf 12: Kommunikation und Synchronisation von Prozessen
