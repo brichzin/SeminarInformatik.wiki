@@ -9,11 +9,11 @@ Algorithmen, Berechenbarkeit
 * Diese Grenzen der Berechenbarkeit sind durch das Voranschreiten der technischen Möglichkeiten (z.B. Quantencomputer) einem stetigem Wandel unterzogen
 * Da für manche Probleme die effizientesten Algorithmen exponentiell viel Zeit benötigen, können wir Daten (Passwörter, Kommunikation, ...) verschlüsseln
 * Interessante Probleme der Berechenbarkeit/Entscheidbarkeit
-** Halteproblem
-** Problem des Handeslreisenden (Routenplanung)
-** Passwortsicherheit
-** Line of Code
-** P/NP - Problem
+* * Halteproblem
+* * Problem des Handeslreisenden (Routenplanung)
+* * Passwortsicherheit
+  * Line of Code
+  * P/NP - Problem
 
 # Bezüge Lehrplan
 Inf 12 - Grenzen der Berechenbarkeit
