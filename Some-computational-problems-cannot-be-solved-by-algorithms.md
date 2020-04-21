@@ -10,7 +10,7 @@ Algorithmen, Berechenbarkeit
 * Da für manche Probleme die effizientesten Algorithmen exponentiell viel Zeit benötigen, können wir Daten (Passwörter, Kommunikation, ...) verschlüsseln
 * Interessante Probleme der Berechenbarkeit/Entscheidbarkeit
   * Halteproblem
-  * Problem des Handeslreisenden (Routenplanung)
+  * Problem des Handelsreisenden (Routenplanung)
   * Passwortsicherheit
   * Line of Code
   * P/NP - Problem
