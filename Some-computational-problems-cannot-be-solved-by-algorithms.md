@@ -16,9 +16,9 @@ Algorithmen, Berechenbarkeit
   * P/NP - Problem
 
 # Bezüge Lehrplan
-Inf 12 - Grenzen der Berechenbarkeit, Formale Sprachen
+Inf 12 - Grenzen der Berechenbarkeit, (Formale Sprachen)
 Inf 11 - Listen (Im vergleich zu Arrays)
-
+Inf 7 - Algorithmik
 
 # Besonderes
 Es geht nicht immer darum eine optimale Lösung zu finden, sondern durch stetige Verbesserung die Effizienz immer weiter zu erhöhen
