@@ -23,3 +23,4 @@ LP Plus Informatik 9.3: Grundlagen der objektorientierten Modellierung und Progr
 LP Plus Informatik 10.2: Objektorientierte Modellierung und Programmierung
 
 # Besonderes
+- Umweltproblematik sollte man auch im Blick behalten
