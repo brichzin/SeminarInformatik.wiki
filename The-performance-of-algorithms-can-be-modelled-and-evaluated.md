@@ -1,5 +1,5 @@
 # Schlagwörter
-Effizienz, Algorithmus, Nutzerbedürfnisse
+Effizienz, Algorithmus, (Nutzerbedürfnisse), Komplexität
 
 # Zusammenfassung
 * Leistung von Algorithmen kann bewertet werden.
