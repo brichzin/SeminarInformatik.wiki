@@ -16,7 +16,6 @@ Effizienz, Algorithmus, Nutzerbedürfnisse
 * Die Wachstumsrate der vom Algorithmus benötigten Ressourcen wird als Komplexität bezeichnet.
 * Die Auswahl des falschen Algorithmus kann zu unnötigen Berechnungen führen. Dies kann wiederum Auswirkungen auf die Umwelt haben (Strom, Ressourcen).
 * Es ist möglich, eine Untergrenze für die Zeit zu quantifizieren, die ein Problem zur Lösung benötigt.
-* Die Informatik befasst sich routinemäßig mit sehr großen und sehr kleinen Mengen von Informationen. Es ist wichtig, in der Lage zu sein, diese Situationen zu bewerten, da sie manchmal zu unseren Gunsten wirken und manchmal gegen uns.
 
 # Bezüge Lehrplan
 NT7 2.3 Beschreibung von Abläufen durch Algorithmen,
