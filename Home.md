@@ -1,3 +1,19 @@
+- [Bildungsstandards Informatik](#bildungsstandards-informatik)
+  * [Sek 1 Prozessbereiche](#sek-1-prozessbereiche)
+  * [Sek 1 Inhaltsbereiche](#sek-1-inhaltsbereiche)
+  * [Sek 2 Prozessbereiche](#sek-2-prozessbereiche)
+  * [Sek 2 Inhaltsbereiche](#sek-2-inhaltsbereiche)
+- [The Big Ideas of K-12 Computer Science Education](#the-big-ideas-of-k-12-computer-science-education)
+- [Bildungsstandards Informatik](#bildungsstandards-informatik-1)
+  * [Sek 1 Prozessbereiche](#sek-1-prozessbereiche-1)
+  * [Sek 1 Inhaltsbereiche](#sek-1-inhaltsbereiche-1)
+  * [Sek 2 Prozessbereiche](#sek-2-prozessbereiche-1)
+  * [Sek 2 Inhaltsbereiche](#sek-2-inhaltsbereiche-1)
+- [The Big Ideas of K-12 Computer Science Education](#the-big-ideas-of-k-12-computer-science-education-1)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Bildungsstandards Informatik
 Quellen:
 * Kompetenzmodell https://informatikstandards.de/standards/kompetenzmodell* 
