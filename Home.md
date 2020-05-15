@@ -1,3 +1,42 @@
+# Bildungsstandards Informatik
+Quellen:
+* Kompetenzmodell https://informatikstandards.de/standards/kompetenzmodell* 
+* BS Sek 1 https://informatikstandards.de/fileadmin/GI/Projekte/Informatikstandards/Dokumente/bildungsstandards_2008.pdf* 
+* BS Sek 2 https://informatikstandards.de/fileadmin/GI/Projekte/Informatikstandards/Dokumente/Bildungsstandards_SII.pdf* 
+
+## Sek 1 Prozessbereiche
+1. [[Modellieren und Implementieren Sek 1]]
+2. [[Begründen und Bewerten Sek 1]]
+3. [[Strukturieren und Vernetzen Sek 1]]
+4. [[Kommunizieren und Kooperieren Sek 1]]
+5. [[Darstellen und Interpretieren Sek 1]]
+Sprachen und Automaten
+
+## Sek 1 Inhaltsbereiche
+1. [[Information und Daten Sek 1]]
+2. [[Algorithmen]]
+3. [[Darstellen und Interpretieren Sek 1]
+4. [[Informatiksysteme Sek 1]]
+5. [[Informatik, Mensch und Gesellschaft Sek 1]]
+ 
+## Sek 2 Prozessbereiche
+1. [[Modellieren und Implementieren Sek 2]]
+2. [[Begründen und Bewerten Sek 2]]
+3. [[Strukturieren und Vernetzen Sek 2]]
+4. [[Kommunizieren und Kooperieren Sek 2]]
+5. [[Darstellen und Interpretieren Sek 2]]
+
+
+## Sek 2 Inhaltsbereiche
+1. [[Information und Daten Sek 2]]
+2. [[Algorithmen Sek 2]]
+3. [[Darstellen und Interpretieren Sek 2]
+4. [[Informatiksysteme Sek 2]]
+5. [[Informatik, Mensch und Gesellschaft Sek 2]]
+
+
+
+
 # The Big Ideas of K-12 Computer Science Education
 Prepared by: Tim Bell, University of Canterbury, NZ
 Paul Tymann, Rochester Institute of Technology, New York, USA
