@@ -19,12 +19,11 @@ Quellen:
 3. [[Strukturieren und Vernetzen Sek 1]]
 4. [[Kommunizieren und Kooperieren Sek 1]]
 5. [[Darstellen und Interpretieren Sek 1]]
-Sprachen und Automaten
 
 ## Sek 1 Inhaltsbereiche
 1. [[Information und Daten Sek 1]]
-2. [[Algorithmen]]
-3. [[Darstellen und Interpretieren Sek 1]
+2. [[Algorithmen Sek 1]]
+3. [[Darstellen und Interpretieren Sek 1]]
 4. [[Informatiksysteme Sek 1]]
 5. [[Informatik, Mensch und Gesellschaft Sek 1]]
  
@@ -39,7 +38,7 @@ Sprachen und Automaten
 ## Sek 2 Inhaltsbereiche
 1. [[Information und Daten Sek 2]]
 2. [[Algorithmen Sek 2]]
-3. [[Darstellen und Interpretieren Sek 2]
+3. [[Darstellen und Interpretieren Sek 2]]
 4. [[Informatiksysteme Sek 2]]
 5. [[Informatik, Mensch und Gesellschaft Sek 2]]
 
