@@ -29,3 +29,7 @@ Schülerinnen und Schüler
 * kennen und verwenden arithmetische und logische Operationen
 * kennen und verwenden grundlegende Operationen zum Zugriff auf die Bestandteile strukturierter Daten
 * stellen Datentypen und Operationen formal dar und nutzen sie sachgerecht
+
+Besonderes:
+* Unterscheidung zwischen Information und Daten
+* Objektorientierung bereits früh einführen (soll helfen die Struktur besser zu verstehen)
