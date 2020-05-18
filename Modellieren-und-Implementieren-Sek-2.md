@@ -23,6 +23,6 @@ Schülerinnen und Schüler
 * reflektieren den Lösungsprozess und nutzen die Erkenntnisse beim weiteren Modellieren und Implementieren
 
 ### Besonderes:
-* Neue Operatoren:
-** Prüfen: Sachverhalte an Fakten oder innerer Logik messen und eventuelle Widersprüche oder Lücken aufdecken
-** Testen: Neuer Teil des Implementierens (vgl. Prüfen)
+Neue Operatoren:
+* Prüfen: Sachverhalte an Fakten oder innerer Logik messen und eventuelle Widersprüche oder Lücken aufdecken
+* Testen: Neuer Teil des Implementierens (vgl. Prüfen)
