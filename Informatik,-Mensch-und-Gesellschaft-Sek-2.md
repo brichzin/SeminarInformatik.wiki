@@ -1,7 +1,9 @@
-Informatiksysteme
-* prägen Informationsgesellschaft
-* stehen in Wechselwirkung Mensch/Gesellschaft
-Auseinandersetzung mit normativen, rechtlichen, ethischen, sozialen Aspekten -> Entwicklung Handlungsrahmen und Verantwortungsbewustsein
+Zusammenfassend:
+* Informatiksysteme
+   * prägen Informationsgesellschaft
+   * stehen in Wechselwirkung Mensch/Gesellschaft
+* Auseinandersetzung mit normativen, rechtlichen, ethischen, sozialen Aspekten
+   * -> Entwicklung Handlungsrahmen und Verantwortungsbewusstsein
 
 Grundlegendes und erhöhtes Anforderungsniveau:
 Schülerinnen und Schüler
