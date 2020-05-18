@@ -22,6 +22,3 @@ Schülerinnen und Schüler
 * setzen einfache Datenmodelle in relationale Modelle um und realisieren diese mit einem Datenbanksystem
 * beeinflussen das Modellverhalten durch zielgerichtete Änderungen
 *  beurteilen das Modell, die Implementierung und die verwendeten Werkzeuge kritisch 
-
-Besonderes:
-*
