@@ -27,4 +27,5 @@
 * erschließen sich selbstständig neue Anwendungen und Informatiksysteme
 
 **Besonderheiten**
+
 Informatiksystem ist eine Zusammenstellung vin Hardware, Software und Netzwerkkomponenten. Zur Nutzung muss ein grundlegendes Verständnis von Aufbau und Funktionsweise vorhanden sein. Mit einem Verständnis von Informatiksystemen können sich die Schülerinnen und Schüler unbekannte Systeme erschließen.
