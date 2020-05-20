@@ -25,6 +25,6 @@
 
 **Besonderheiten**
 * Kommunizieren heißt nicht nur Aufnehmen und Verstehen von Information,sondern  auch  Weitergeben  und  Darstellen  von  Information.
-* Besonders  bei  Gruppen-  und  Projektarbeit  wird  die  Kommunikations-  undKooperationsfähigkeit  der  Schülerinnen  und  Schüler  gefördert. 
+* Besonders  bei  Gruppen-  und  Projektarbeit  wird  die  Kommunikations-  und Kooperationsfähigkeit  der  Schülerinnen  und  Schüler  gefördert. 
 * In  höheren  Klassenstufen  hat  die  kooperative  Erarbeitung  einen  größerenStellenwert. 
 
